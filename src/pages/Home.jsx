@@ -694,11 +694,7 @@ export default function Home() {
               <ul className="details-list-bullets">
                 <li>
                   <MapPin size={20} className="icon-red" style={{ marginTop: 2 }} />
-                  <span><strong>Office:</strong> No: 13, 6, Tamilar St, Loganathan Nagar, Padmanabha Nagar, Choolaimedu, Chennai – 600094</span>
-                </li>
-                <li>
-                  <MapPin size={20} className="icon-red" style={{ marginTop: 2, opacity: 0.95 }} />
-                  <span><strong>Branch (Kancheepuram):</strong> #251, Sugumar Garden, IrandamKattalai, Kovur (Po), Kancheepuram (Dt), Tamil Nadu – 600122</span>
+                  <span><strong>Office:</strong> #251, Sugumar Garden, IrandamKattalai, Kovur (Po), Kancheepuram (Dt), Tamil Nadu – 600122</span>
                 </li>
                 <li>
                   <MapPin size={20} className="icon-red" style={{ marginTop: 2, opacity: 0.9 }} />

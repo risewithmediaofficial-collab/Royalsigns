@@ -188,11 +188,6 @@ export default function Services() {
         <div className="container branch-info-grid">
           <div className="branch-info-item">
             <span className="branch-label">OFFICE</span>
-            <p>No: 13, 6, Tamilar St, Loganathan Nagar, Padmanabha Nagar, Choolaimedu, Chennai – 600094</p>
-          </div>
-          <div className="branch-divider" />
-          <div className="branch-info-item">
-            <span className="branch-label">BRANCH (KANCHEEPURAM)</span>
             <p>#251, Sugumar Garden, IrandamKattalai, Kovur (Po), Kancheepuram (Dt), Tamil Nadu – 600122</p>
           </div>
           <div className="branch-divider" />

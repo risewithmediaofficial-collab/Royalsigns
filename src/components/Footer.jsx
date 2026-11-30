@@ -51,13 +51,7 @@ export default function Footer() {
             <li>
               <MapPin size={20} className="footer-icon-yellow" />
               <span>
-                <strong>Office:</strong> No: 13, 6, Tamilar St, Loganathan Nagar, Padmanabha Nagar, Choolaimedu, Chennai, Tamil Nadu 600094
-              </span>
-            </li>
-            <li>
-              <MapPin size={20} className="footer-icon-yellow" style={{ opacity: 0.95 }} />
-              <span>
-                <strong>Branch (Kancheepuram):</strong> #251, Sugumar Garden, IrandamKattalai, Kovur (Po), Kancheepuram (Dt), Tamil Nadu – 600122
+                <strong>Office:</strong> #251, Sugumar Garden, IrandamKattalai, Kovur (Po), Kancheepuram (Dt), Tamil Nadu – 600122
               </span>
             </li>
             <li>

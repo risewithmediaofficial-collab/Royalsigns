@@ -71,16 +71,6 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4>Office Address</h4>
-                  <p>No: 13, 6, Tamilar St, Loganathan Nagar, Padmanabha Nagar, Choolaimedu, Chennai, Tamil Nadu 600094</p>
-                </div>
-              </li>
-
-              <li>
-                <div className="info-icon-circle">
-                  <MapPin size={22} className="icon-red" />
-                </div>
-                <div>
-                  <h4>Branch Address (Kancheepuram)</h4>
                   <p>#251, Sugumar Garden, IrandamKattalai, Kovur (Po), Kancheepuram (Dt), Tamil Nadu – 600122</p>
                 </div>
               </li>
