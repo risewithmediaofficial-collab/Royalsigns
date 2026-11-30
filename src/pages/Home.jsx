@@ -14,7 +14,6 @@ import {
 import BeforeAfterSlider from '../components/BeforeAfterSlider';
 import IntroAnimation from '../components/ui/scroll-morph-hero';
 import DomeGallery from '../components/ui/DomeGallery';
-import OfferStickerModal from '../components/OfferStickerModal';
 import './Home.css';
 
 // Image for about visual section loaded lazily (avoids double-bundle with glob)
@@ -257,7 +256,6 @@ export default function Home() {
 
   return (
     <div className="home-page-white">
-      <OfferStickerModal />
 
       {/* Circle Animation Hero Section */}
       <section className="hero-animation-section">

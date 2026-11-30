@@ -2,66 +2,53 @@ import React, { useState, useEffect } from 'react';
 import { X, Sparkles, Gift, ArrowRight, Award } from 'lucide-react';
 import './OfferStickerModal.css';
 
-const SESSION_KEY = 'royal_signs_silver_offer_dismissed';
-
 export default function OfferStickerModal() {
   const [isOpen, setIsOpen] = useState(false);
+  const [pulseKey, setPulseKey] = useState(0);
 
+  // Show on every page load / refresh
   useEffect(() => {
-    // Show popup when user opens the home screen (once per browser session)
-    const alreadyDismissed = sessionStorage.getItem(SESSION_KEY);
-    if (alreadyDismissed) return;
-
-    const timer = setTimeout(() => {
+    const initialTimer = setTimeout(() => {
       setIsOpen(true);
     }, 450);
 
-    return () => clearTimeout(timer);
+    return () => clearTimeout(initialTimer);
   }, []);
 
-  // Lock body scroll while popup is visible
+  // Re-show / animate every 10 seconds while user is inside the website
   useEffect(() => {
-    if (!isOpen) return;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
+    const interval = setInterval(() => {
+      setIsOpen(true);
+      setPulseKey((k) => k + 1);
+    }, 10000);
 
-    const handleKeyDown = (e) => {
-      if (e.key === 'Escape') handleClose();
-    };
-    window.addEventListener('keydown', handleKeyDown);
-
-    return () => {
-      document.body.style.overflow = prevOverflow;
-      window.removeEventListener('keydown', handleKeyDown);
-    };
-  }, [isOpen]);
+    return () => clearInterval(interval);
+  }, []);
 
   const handleClose = () => {
     setIsOpen(false);
-    sessionStorage.setItem(SESSION_KEY, '1');
   };
 
   const handleClaimOffer = () => {
-    handleClose();
+    setIsOpen(false);
     window.dispatchEvent(new CustomEvent('toggle-quote-modal', { detail: { open: true } }));
   };
 
   if (!isOpen) return null;
 
   return (
-    <div
-      className="offer-sticker-overlay"
-      onClick={handleClose}
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="offer-sticker-title"
+    <aside
+      key={pulseKey}
+      className="offer-sticker-side-dock"
+      role="region"
+      aria-label="Special Silver Offer"
     >
-      <div className="offer-sticker-wrapper" onClick={(e) => e.stopPropagation()}>
+      <div className="offer-sticker-wrapper">
         {/* Tilted Top Ribbon Badge */}
         <div className="sticker-top-ribbon">
-          <Sparkles size={14} />
-          <span>EXCLUSIVE SILVER OFFER</span>
-          <Sparkles size={14} />
+          <Sparkles size={12} />
+          <span>SILVER OFFER</span>
+          <Sparkles size={12} />
         </div>
 
         {/* Close Button */}
@@ -71,7 +58,7 @@ export default function OfferStickerModal() {
           onClick={handleClose}
           aria-label="Close offer popup"
         >
-          <X size={20} />
+          <X size={16} />
         </button>
 
         {/* Die-Cut Sticker Card */}
@@ -81,30 +68,25 @@ export default function OfferStickerModal() {
           {/* Header */}
           <div className="sticker-header">
             <span className="sticker-brand-pill">ROYAL SIGNS SPECIAL</span>
-            <h2 id="offer-sticker-title" className="sticker-title">
+            <h2 className="sticker-title">
               Bill More, Win <span className="silver-shimmer-text">Pure Silver!</span>
             </h2>
-            <p className="sticker-subtitle">
-              Book your signage project today &amp; take home guaranteed silver rewards
-            </p>
           </div>
 
           {/* Two Silver Reward Tiers */}
           <div className="sticker-tiers">
             {/* Tier 1: Above 3 Lakhs -> 10g Silver Free */}
             <div className="sticker-tier-card tier-silver-10">
-              <div className="tier-coin-badge">
-                <div className="silver-coin">
-                  <span className="coin-weight">10g</span>
-                  <span className="coin-metal">SILVER</span>
-                </div>
+              <div className="silver-coin">
+                <span className="coin-weight">10g</span>
+                <span className="coin-metal">SILVER</span>
               </div>
               <div className="tier-details">
                 <span className="tier-bill-label">Bill Above</span>
                 <div className="tier-bill-amount">₹3 Lakhs</div>
                 <div className="tier-reward-pill">
-                  <Gift size={14} />
-                  <span>10g Silver Free</span>
+                  <Gift size={12} />
+                  <span>10g Free</span>
                 </div>
               </div>
             </div>
@@ -112,40 +94,33 @@ export default function OfferStickerModal() {
             {/* Tier 2: Above 6 Lakhs -> 22g Silver Free */}
             <div className="sticker-tier-card tier-silver-22">
               <div className="best-value-tag">
-                <Award size={12} />
-                <span>MEGA REWARD</span>
+                <Award size={10} />
+                <span>MEGA</span>
               </div>
-              <div className="tier-coin-badge">
-                <div className="silver-coin silver-coin-premium">
-                  <span className="coin-weight">22g</span>
-                  <span className="coin-metal">SILVER</span>
-                </div>
+              <div className="silver-coin silver-coin-premium">
+                <span className="coin-weight">22g</span>
+                <span className="coin-metal">SILVER</span>
               </div>
               <div className="tier-details">
                 <span className="tier-bill-label">Bill Above</span>
                 <div className="tier-bill-amount">₹6 Lakhs</div>
                 <div className="tier-reward-pill reward-pill-gold">
-                  <Gift size={14} />
-                  <span>22g Silver Free</span>
+                  <Gift size={12} />
+                  <span>22g Free</span>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* CTA & Footer */}
-          <div className="sticker-actions">
-            <button type="button" className="sticker-cta-btn" onClick={handleClaimOffer}>
-              <span>Claim Offer &amp; Get Free Quote</span>
-              <ArrowRight size={18} />
-            </button>
-            <button type="button" className="sticker-dismiss-link" onClick={handleClose}>
-              Maybe later, continue browsing
-            </button>
-          </div>
+          {/* CTA */}
+          <button type="button" className="sticker-cta-btn" onClick={handleClaimOffer}>
+            <span>Claim Offer Now</span>
+            <ArrowRight size={16} />
+          </button>
 
-          <p className="sticker-tnc">*Offer valid on qualifying signage orders. T&amp;C apply.</p>
+          <p className="sticker-tnc">*Valid on qualifying orders. T&amp;C apply.</p>
         </div>
       </div>
-    </div>
+    </aside>
   );
 }

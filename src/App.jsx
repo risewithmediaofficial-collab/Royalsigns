@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import FloatButtons from './components/FloatButtons';
 import QuoteFormModal from './components/QuoteFormModal';
+import OfferStickerModal from './components/OfferStickerModal';
 import ScrollToTop from './components/ScrollToTop';
 
 // Lazy-load pages so each page's images only load when that route is visited
@@ -48,6 +49,7 @@ function App() {
 
         <Footer />
         <FloatButtons />
+        <OfferStickerModal />
         <QuoteFormModal />
       </div>
     </Router>
