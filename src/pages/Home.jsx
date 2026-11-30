@@ -14,6 +14,7 @@ import {
 import BeforeAfterSlider from '../components/BeforeAfterSlider';
 import IntroAnimation from '../components/ui/scroll-morph-hero';
 import DomeGallery from '../components/ui/DomeGallery';
+import OfferStickerModal from '../components/OfferStickerModal';
 import './Home.css';
 
 // Image for about visual section loaded lazily (avoids double-bundle with glob)
@@ -256,6 +257,7 @@ export default function Home() {
 
   return (
     <div className="home-page-white">
+      <OfferStickerModal />
 
       {/* Circle Animation Hero Section */}
       <section className="hero-animation-section">
@@ -693,6 +695,10 @@ export default function Home() {
                 <li>
                   <MapPin size={20} className="icon-red" style={{ marginTop: 2 }} />
                   <span><strong>Office:</strong> No: 13, 6, Tamilar St, Loganathan Nagar, Padmanabha Nagar, Choolaimedu, Chennai – 600094</span>
+                </li>
+                <li>
+                  <MapPin size={20} className="icon-red" style={{ marginTop: 2, opacity: 0.95 }} />
+                  <span><strong>Branch (Kancheepuram):</strong> #251, Sugumar Garden, IrandamKattalai, Kovur (Po), Kancheepuram (Dt), Tamil Nadu – 600122</span>
                 </li>
                 <li>
                   <MapPin size={20} className="icon-red" style={{ marginTop: 2, opacity: 0.9 }} />

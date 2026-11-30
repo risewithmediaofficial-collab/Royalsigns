@@ -55,6 +55,12 @@ export default function Footer() {
               </span>
             </li>
             <li>
+              <MapPin size={20} className="footer-icon-yellow" style={{ opacity: 0.95 }} />
+              <span>
+                <strong>Branch (Kancheepuram):</strong> #251, Sugumar Garden, IrandamKattalai, Kovur (Po), Kancheepuram (Dt), Tamil Nadu – 600122
+              </span>
+            </li>
+            <li>
               <MapPin size={20} className="footer-icon-yellow" style={{ opacity: 0.9 }} />
               <span>
                 <strong>Branch (Krishnagiri):</strong> #3/243 Naveen Arcade, CSB Bank Basement, Salem Highway Service Road, Krishnagiri – 635002

@@ -192,6 +192,11 @@ export default function Services() {
           </div>
           <div className="branch-divider" />
           <div className="branch-info-item">
+            <span className="branch-label">BRANCH (KANCHEEPURAM)</span>
+            <p>#251, Sugumar Garden, IrandamKattalai, Kovur (Po), Kancheepuram (Dt), Tamil Nadu – 600122</p>
+          </div>
+          <div className="branch-divider" />
+          <div className="branch-info-item">
             <span className="branch-label">BRANCH (KRISHNAGIRI)</span>
             <p>#3/243, Naveen Arcade, CSB Bank Basement, Salem Highway Service Road, KRISHNAGIRI – 635002</p>
           </div>

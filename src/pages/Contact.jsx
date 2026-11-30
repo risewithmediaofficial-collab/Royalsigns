@@ -80,6 +80,16 @@ export default function Contact() {
                   <MapPin size={22} className="icon-red" />
                 </div>
                 <div>
+                  <h4>Branch Address (Kancheepuram)</h4>
+                  <p>#251, Sugumar Garden, IrandamKattalai, Kovur (Po), Kancheepuram (Dt), Tamil Nadu – 600122</p>
+                </div>
+              </li>
+
+              <li>
+                <div className="info-icon-circle">
+                  <MapPin size={22} className="icon-red" />
+                </div>
+                <div>
                   <h4>Branch Address (Krishnagiri)</h4>
                   <p>#3/243 Naveen Arcade, CSB Bank Basement, Salem Highway Service Road, Krishnagiri – 635002</p>
                 </div>
