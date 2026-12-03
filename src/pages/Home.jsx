@@ -135,9 +135,9 @@ export default function Home() {
       }, 20);
     };
 
-    animateStat("11", setExperience);
-    animateStat("680", setProjects);
-    animateStat("4299", setSignages);
+    animateStat("12", setExperience);
+    animateStat("705", setProjects);
+    animateStat("4317", setSignages);
     animateStat("75", setAcpWorks);
   }, []);
   const clientLogos = [
@@ -266,7 +266,7 @@ export default function Home() {
       {/* Trusted Clients Slider */}
       <section className="trusted-clients-section">
         <div className="container">
-          <p className="trusted-title text-center">TRUSTED BY 680+ PROJECTS ACROSS CHENNAI &amp; KRISHNAGIRI</p>
+          <p className="trusted-title text-center">TRUSTED BY 705+ PROJECTS ACROSS CHENNAI &amp; KRISHNAGIRI</p>
           <div className="logos-slider-marquee">
             <div className="logos-track">
               {clientLogos.concat(clientLogos).map((logo, index) => (

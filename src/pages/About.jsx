@@ -53,7 +53,7 @@ export default function About() {
         <div className="container story-grid">
           <div className="story-image-side glass-panel">
             <div className="story-box-badge pulse-glow-element">
-              <h3>11+</h3>
+              <h3>12+</h3>
               <p>Years of Excellence</p>
             </div>
             <div className="story-logo-neon">
@@ -68,18 +68,18 @@ export default function About() {
               At Royal Signs, we specialize in delivering complete signage and branding solutions with professional craftsmanship and premium quality. Our expertise includes acrylic letters, trim cap letters, LED signages, ACP elevations, glazing works, unipoles, uniform fabrication, and a wide range of custom branding solutions tailored for businesses of all sizes.
             </p>
             <p>
-              With 11+ years of industry experience, we have successfully completed <strong>680+ projects</strong>, <strong>4,299+ signages</strong>, <strong>75+ ACP elevation works</strong>, and <strong>34+ interior projects</strong>. From concept and design to fabrication and on-site installation, we provide end-to-end solutions that ensure quality, durability, and outstanding visual appeal.
+              With 12+ years of industry experience, we have successfully completed <strong>705+ projects</strong>, <strong>4,317+ signages</strong>, <strong>75+ ACP elevation works</strong>, and <strong>38+ interior projects</strong>. From concept and design to fabrication and on-site installation, we provide end-to-end solutions that ensure quality, durability, and outstanding visual appeal.
             </p>
             <p>
               Whether you are looking to enhance your shop, office, showroom, restaurant, hospital, educational institution, or corporate workspace, our team creates signage that strengthens your brand identity and gives your business a premium, professional appearance.
             </p>
             <div className="story-stats-grid">
               <div className="story-stat">
-                <span className="stat-number">680+</span>
+                <span className="stat-number">705+</span>
                 <span className="stat-label">Projects</span>
               </div>
               <div className="story-stat">
-                <span className="stat-number">4,299+</span>
+                <span className="stat-number">4,317+</span>
                 <span className="stat-label">Signages</span>
               </div>
               <div className="story-stat">
@@ -87,7 +87,7 @@ export default function About() {
                 <span className="stat-label">Elevations</span>
               </div>
               <div className="story-stat">
-                <span className="stat-number">34+</span>
+                <span className="stat-number">38+</span>
                 <span className="stat-label">Interiors</span>
               </div>
             </div>

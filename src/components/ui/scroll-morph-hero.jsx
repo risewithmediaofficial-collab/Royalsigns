@@ -311,19 +311,19 @@ export default function IntroAnimation() {
     const statsOpacity = useTransform(smoothMorph, [0, 0.45], [1, 0]);
 
     const cornerStats = [
-        { label: "Projects Completed", value: "680+", positionClass: "top-left" },
-        { label: "Signages Installed", value: "4,299+", positionClass: "top-right" },
+        { label: "Projects Completed", value: "705+", positionClass: "top-left" },
+        { label: "Signages Installed", value: "4,317+", positionClass: "top-right" },
         { label: "Google Rating", value: "4.7 ★", positionClass: "middle-left" },
-        { label: "Years Experience", value: "11+", positionClass: "middle-right" },
+        { label: "Years Experience", value: "12+", positionClass: "middle-right" },
         { label: "ACP Elevation Works", value: "75+", positionClass: "bottom-left" },
-        { label: "Premium Interiors", value: "34+", positionClass: "bottom-right" }
+        { label: "Premium Interiors", value: "38+", positionClass: "bottom-right" }
     ];
 
     const mobileStats = [
         { label: "Google Rating", value: "4.7 ★" },
-        { label: "Experience", value: "11+ Years" },
-        { label: "Projects Done", value: "680+" },
-        { label: "Signages", value: "4,299+" }
+        { label: "Experience", value: "12+ Years" },
+        { label: "Projects Done", value: "705+" },
+        { label: "Signages", value: "4,317+" }
     ];
 
     const showStats = introPhase === "circle";
@@ -405,7 +405,7 @@ export default function IntroAnimation() {
                             <span style={{ color: '#D62828' }}>That Elevates Your Brand</span>
                         </h2>
                         <p>
-                            11+ Years of Excellence • 673+ Projects Completed • 4,291+ Signages Installed • Complete Design, Fabrication & Installation Across Chennai & Krishnagiri
+                            12+ Years of Excellence • 705+ Projects Completed • 4,317+ Signages Installed • Complete Design, Fabrication & Installation Across Chennai & Krishnagiri
                         </p>
                         <div className="smh-btn-row">
                             <button 

@@ -17,7 +17,7 @@ const CounterItem = ({ target, suffix = '', label, duration = 2000 }) => {
 
           const totalMiliseconds = duration;
           const incrementTime = Math.max(Math.floor(totalMiliseconds / end), 15);
-          
+
           const timer = setInterval(() => {
             start += Math.ceil(end / (totalMiliseconds / incrementTime));
             if (start >= end) {
@@ -61,7 +61,7 @@ export default function AnimatedCounter() {
   return (
     <div className="counter-container section-padding">
       <div className="container counter-grid">
-        <CounterItem target="11" suffix="+" label="Years in Business (Since 2015)" />
+        <CounterItem target="12" suffix="+" label="Years in Business (Since 2015)" />
         <CounterItem target="1200" suffix="+" label="Premium Signboards Delivered" />
         <CounterItem target="168" suffix="+" label="Happy Client Reviews" />
         <CounterItem target="98" suffix="%" label="Fast & On-Time Delivery" />
