@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X, Sparkles, Gift, ArrowRight, Award } from 'lucide-react';
+import { X, Sparkles, ArrowRight, Layers, Hammer } from 'lucide-react';
 import './OfferStickerModal.css';
 
 export default function OfferStickerModal() {
@@ -29,7 +29,7 @@ export default function OfferStickerModal() {
     setIsOpen(false);
   };
 
-  const handleClaimOffer = () => {
+  const handleGetQuote = () => {
     setIsOpen(false);
     window.dispatchEvent(new CustomEvent('toggle-quote-modal', { detail: { open: true } }));
   };
@@ -41,13 +41,13 @@ export default function OfferStickerModal() {
       key={pulseKey}
       className="offer-sticker-side-dock"
       role="region"
-      aria-label="Special Silver Offer"
+      aria-label="Royal Signs Specialty Works"
     >
       <div className="offer-sticker-wrapper">
         {/* Tilted Top Ribbon Badge */}
         <div className="sticker-top-ribbon">
           <Sparkles size={12} />
-          <span>SILVER OFFER</span>
+          <span>NEW SERVICES</span>
           <Sparkles size={12} />
         </div>
 
@@ -56,7 +56,7 @@ export default function OfferStickerModal() {
           type="button"
           className="offer-sticker-close"
           onClick={handleClose}
-          aria-label="Close offer popup"
+          aria-label="Close services popup"
         >
           <X size={16} />
         </button>
@@ -67,58 +67,42 @@ export default function OfferStickerModal() {
 
           {/* Header */}
           <div className="sticker-header">
-            <span className="sticker-brand-pill">ROYAL SIGNS SPECIAL</span>
+            <span className="sticker-brand-pill">ROYAL SIGNS</span>
             <h2 className="sticker-title">
-              Bill More, Win <span className="silver-shimmer-text">Pure Silver!</span>
+              Custom Fabrication &amp; <span className="silver-shimmer-text">Interiors</span>
             </h2>
           </div>
 
-          {/* Two Silver Reward Tiers */}
+          {/* Two Featured Services */}
           <div className="sticker-tiers">
-            {/* Tier 1: Above 3 Lakhs -> 10g Silver Free */}
+            {/* Service 1: SS Railings & Staircases */}
             <div className="sticker-tier-card tier-silver-10">
-              <div className="silver-coin">
-                <span className="coin-weight">10g</span>
-                <span className="coin-metal">SILVER</span>
+              <div className="service-icon-badge service-badge-ss">
+                <Layers size={22} />
               </div>
               <div className="tier-details">
-                <span className="tier-bill-label">Bill Above</span>
-                <div className="tier-bill-amount">₹3 Lakhs</div>
-                <div className="tier-reward-pill">
-                  <Gift size={12} />
-                  <span>10g Free</span>
-                </div>
+                <div className="service-card-title">SS Railings &amp; Staircases</div>
+                <span className="service-card-sub">Modern Steel &amp; Glass</span>
               </div>
             </div>
 
-            {/* Tier 2: Above 6 Lakhs -> 22g Silver Free */}
+            {/* Service 2: Wood Works */}
             <div className="sticker-tier-card tier-silver-22">
-              <div className="best-value-tag">
-                <Award size={10} />
-                <span>MEGA</span>
-              </div>
-              <div className="silver-coin silver-coin-premium">
-                <span className="coin-weight">22g</span>
-                <span className="coin-metal">SILVER</span>
+              <div className="service-icon-badge service-badge-wood">
+                <Hammer size={22} />
               </div>
               <div className="tier-details">
-                <span className="tier-bill-label">Bill Above</span>
-                <div className="tier-bill-amount">₹6 Lakhs</div>
-                <div className="tier-reward-pill reward-pill-gold">
-                  <Gift size={12} />
-                  <span>22g Free</span>
-                </div>
+                <div className="service-card-title">Wood Works</div>
+                <span className="service-card-sub">Custom Interiors &amp; Finish</span>
               </div>
             </div>
           </div>
 
           {/* CTA */}
-          <button type="button" className="sticker-cta-btn" onClick={handleClaimOffer}>
-            <span>Claim Offer Now</span>
+          <button type="button" className="sticker-cta-btn" onClick={handleGetQuote}>
+            <span>Get Free Quote</span>
             <ArrowRight size={16} />
           </button>
-
-          <p className="sticker-tnc">*Valid on qualifying orders. T&amp;C apply.</p>
         </div>
       </div>
     </aside>

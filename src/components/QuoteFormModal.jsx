@@ -172,8 +172,10 @@ export default function QuoteFormModal() {
                   <option value="Concept Signages">Concept Signages</option>
                   <option value="Neon Sign Boards">Neon Sign Boards</option>
                   <option value="Flex & Vinyl Printing">Flex & Vinyl Printing</option>
-                  <option value="Vehicle & Shop Branding">Vehicle & Shop Branding</option>
-                  <option value="Repair & Maintenance">Repair & Maintenance</option>
+                  <option value="Vehicle & Shop Branding">Vehicle &amp; Shop Branding</option>
+                  <option value="SS Railings & Staircases">SS Railings &amp; Staircases</option>
+                  <option value="Wood Works">Wood Works</option>
+                  <option value="Repair & Maintenance">Repair &amp; Maintenance</option>
                 </select>
               </div>
 
